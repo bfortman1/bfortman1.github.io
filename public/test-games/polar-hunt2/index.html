@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arctic Bear Hunt</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sky" aria-hidden="true">
+  <div class="aurora a1"></div>
+  <div class="aurora a2"></div>
+  <div class="aurora a3"></div>
+  <div class="stars"></div>
+  <div class="snow s1"></div>
+  <div class="snow s2"></div>
+  <div class="snow s3"></div>
+</div>
+<main class="cabinet">
+  <header class="hud">
+    <div class="hud-cell"><span class="hud-label">Food</span><span id="score" class="hud-value">0</span></div>
+    <div class="hud-cell"><span class="hud-label">Hunger</span><span id="energy" class="pips" aria-label="energy"></span></div>
+    <div class="hud-cell"><span class="hud-label">Hunt</span><span id="wave" class="hud-value">1</span></div>
+  </header>
+  <div class="stage">
+    <canvas id="game" width="480" height="640" aria-label="Arctic Bear Hunt game board"></canvas>
+    <div id="overlay" class="overlay">
+      <h1 id="overlay-title">Arctic Bear Hunt</h1>
+      <p id="overlay-text">The bear is hungry. Hunt the fish, seals, and penguins before they reach the ice floe.</p>
+      <button id="start-btn" type="button">Start the hunt</button>
+      <p class="keys">Move: arrow keys or A / D &nbsp; Throw: space</p>
+    </div>
+  </div>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
