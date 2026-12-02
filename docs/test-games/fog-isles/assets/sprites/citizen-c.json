@@ -1,0 +1,212 @@
+{
+ "frames": {
+  "walk-0": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 22
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 22
+   },
+   "sourceSize": {
+    "w": 12,
+    "h": 22
+   }
+  },
+  "walk-1": {
+   "frame": {
+    "x": 12,
+    "y": 0,
+    "w": 12,
+    "h": 22
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 22
+   },
+   "sourceSize": {
+    "w": 12,
+    "h": 22
+   }
+  },
+  "walk-2": {
+   "frame": {
+    "x": 24,
+    "y": 0,
+    "w": 12,
+    "h": 22
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 22
+   },
+   "sourceSize": {
+    "w": 12,
+    "h": 22
+   }
+  },
+  "walk-3": {
+   "frame": {
+    "x": 36,
+    "y": 0,
+    "w": 12,
+    "h": 22
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 22
+   },
+   "sourceSize": {
+    "w": 12,
+    "h": 22
+   }
+  },
+  "walk-4": {
+   "frame": {
+    "x": 48,
+    "y": 0,
+    "w": 12,
+    "h": 22
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 22
+   },
+   "sourceSize": {
+    "w": 12,
+    "h": 22
+   }
+  },
+  "walk-5": {
+   "frame": {
+    "x": 60,
+    "y": 0,
+    "w": 12,
+    "h": 22
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 22
+   },
+   "sourceSize": {
+    "w": 12,
+    "h": 22
+   }
+  },
+  "awake-0": {
+   "frame": {
+    "x": 72,
+    "y": 0,
+    "w": 12,
+    "h": 22
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 22
+   },
+   "sourceSize": {
+    "w": 12,
+    "h": 22
+   }
+  },
+  "awake-1": {
+   "frame": {
+    "x": 84,
+    "y": 0,
+    "w": 12,
+    "h": 22
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 22
+   },
+   "sourceSize": {
+    "w": 12,
+    "h": 22
+   }
+  },
+  "awake-2": {
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 12,
+    "h": 22
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 22
+   },
+   "sourceSize": {
+    "w": 12,
+    "h": 22
+   }
+  },
+  "awake-3": {
+   "frame": {
+    "x": 108,
+    "y": 0,
+    "w": 12,
+    "h": 22
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 22
+   },
+   "sourceSize": {
+    "w": 12,
+    "h": 22
+   }
+  }
+ },
+ "meta": {
+  "image": "citizen-c.png",
+  "size": {
+   "w": 120,
+   "h": 22
+  },
+  "scale": "1"
+ }
+}
