@@ -1,0 +1,172 @@
+{
+ "frames": {
+  "cliffs-near": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 240,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 240,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 240,
+    "h": 80
+   }
+  },
+  "lighthouse-near": {
+   "frame": {
+    "x": 240,
+    "y": 0,
+    "w": 240,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 240,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 240,
+    "h": 80
+   }
+  },
+  "cannery-near": {
+   "frame": {
+    "x": 480,
+    "y": 0,
+    "w": 240,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 240,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 240,
+    "h": 80
+   }
+  },
+  "coast-near": {
+   "frame": {
+    "x": 720,
+    "y": 0,
+    "w": 240,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 240,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 240,
+    "h": 80
+   }
+  },
+  "mire-near": {
+   "frame": {
+    "x": 0,
+    "y": 80,
+    "w": 240,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 240,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 240,
+    "h": 80
+   }
+  },
+  "church-near": {
+   "frame": {
+    "x": 240,
+    "y": 80,
+    "w": 240,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 240,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 240,
+    "h": 80
+   }
+  },
+  "atoll-near": {
+   "frame": {
+    "x": 480,
+    "y": 80,
+    "w": 240,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 240,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 240,
+    "h": 80
+   }
+  },
+  "lava-near": {
+   "frame": {
+    "x": 720,
+    "y": 80,
+    "w": 240,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 240,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 240,
+    "h": 80
+   }
+  }
+ },
+ "meta": {
+  "image": "bg-near.png",
+  "size": {
+   "w": 960,
+   "h": 160
+  },
+  "scale": "1"
+ }
+}

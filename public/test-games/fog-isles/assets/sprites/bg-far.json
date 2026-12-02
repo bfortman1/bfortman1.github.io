@@ -1,0 +1,172 @@
+{
+ "frames": {
+  "cliffs-far": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 240,
+    "h": 96
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 240,
+    "h": 96
+   },
+   "sourceSize": {
+    "w": 240,
+    "h": 96
+   }
+  },
+  "lighthouse-far": {
+   "frame": {
+    "x": 240,
+    "y": 0,
+    "w": 240,
+    "h": 96
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 240,
+    "h": 96
+   },
+   "sourceSize": {
+    "w": 240,
+    "h": 96
+   }
+  },
+  "cannery-far": {
+   "frame": {
+    "x": 480,
+    "y": 0,
+    "w": 240,
+    "h": 96
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 240,
+    "h": 96
+   },
+   "sourceSize": {
+    "w": 240,
+    "h": 96
+   }
+  },
+  "coast-far": {
+   "frame": {
+    "x": 720,
+    "y": 0,
+    "w": 240,
+    "h": 96
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 240,
+    "h": 96
+   },
+   "sourceSize": {
+    "w": 240,
+    "h": 96
+   }
+  },
+  "mire-far": {
+   "frame": {
+    "x": 0,
+    "y": 96,
+    "w": 240,
+    "h": 96
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 240,
+    "h": 96
+   },
+   "sourceSize": {
+    "w": 240,
+    "h": 96
+   }
+  },
+  "church-far": {
+   "frame": {
+    "x": 240,
+    "y": 96,
+    "w": 240,
+    "h": 96
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 240,
+    "h": 96
+   },
+   "sourceSize": {
+    "w": 240,
+    "h": 96
+   }
+  },
+  "atoll-far": {
+   "frame": {
+    "x": 480,
+    "y": 96,
+    "w": 240,
+    "h": 96
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 240,
+    "h": 96
+   },
+   "sourceSize": {
+    "w": 240,
+    "h": 96
+   }
+  },
+  "lava-far": {
+   "frame": {
+    "x": 720,
+    "y": 96,
+    "w": 240,
+    "h": 96
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 240,
+    "h": 96
+   },
+   "sourceSize": {
+    "w": 240,
+    "h": 96
+   }
+  }
+ },
+ "meta": {
+  "image": "bg-far.png",
+  "size": {
+   "w": 960,
+   "h": 192
+  },
+  "scale": "1"
+ }
+}
