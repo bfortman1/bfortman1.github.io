@@ -1,12 +1,31 @@
-# React + Vite
+# Ampersand-Interactive
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Source for [www.ampersand-interactive.com](https://www.ampersand-interactive.com), served by GitHub Pages from `docs/`.
 
-Currently, two official plugins are available:
+## Commands
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Local dev server |
+| `npm run build` | Builds to `docs/` (and copies `404.html` for client-side routing) |
+| `npm run preview` | Serves the built `docs/` locally |
+| `npm run lint` | ESLint |
+| `npm run images` | Regenerates `public/og-image.png` and `public/apple-touch-icon.png` from `scripts/images/*.html` (needs Chrome/Chromium; set `CHROME=/path/to/chrome` if it isn't on your PATH) |
 
-## Expanding the ESLint configuration
+## Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- `src/content/` holds the editable content: `products.json` (products), `lab.json` (Lab experiments) and `site.js` (navigation and principles).
+- `src/art/` holds the original artwork: the ampersand mark (`ampersand.js`) and the Lab illustrations (`LabArt.jsx`).
+- `src/lib/` holds the no-dependency motion toolkit (`motion.js`), hooks (`hooks.js`) and theme handling (`theme.js`).
+- `src/components/`, `src/pages/`: UI.
+- `public/test-games/` holds the Lab games, served as-is.
+
+## Theme
+
+The site follows the visitor's system light/dark setting by default. The switch in the header and footer stores an override in `localStorage` (`ai-theme`), and an inline script in `index.html` applies it before first paint.
+
+## Adding a Lab experiment
+
+1. Put the build in `public/test-games/<folder>/`.
+2. Add an entry to `src/content/lab.json`.
+3. Optionally add an illustration to `src/art/LabArt.jsx` and register it in `src/art/labArtMap.js`.

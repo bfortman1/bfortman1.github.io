@@ -4,7 +4,7 @@ import reactHooks from 'eslint-plugin-react-hooks'
 import reactRefresh from 'eslint-plugin-react-refresh'
 
 export default [
-  { ignores: ['dist'] },
+  { ignores: ['dist', 'docs', 'public/test-games'] },
   {
     files: ['**/*.{js,jsx}'],
     languageOptions: {

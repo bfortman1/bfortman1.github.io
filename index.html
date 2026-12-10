@@ -2,12 +2,40 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ampersand-Interactive</title>
+    <title>Ampersand-Interactive: Complexity, refined.</title>
+    <meta name="description" content="Ampersand-Interactive makes games and software that turn complexity into simplicity. Home of Nosey Boopers and the Lab." />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0b0d" media="(prefers-color-scheme: dark)" />
+    <meta property="og:title" content="Ampersand-Interactive" />
+    <meta property="og:description" content="Complexity, refined. Games and software that feel effortless." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.ampersand-interactive.com/" />
+    <meta property="og:image" content="https://www.ampersand-interactive.com/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script>
+      // Apply a saved theme before first paint to avoid a flash of the wrong colors.
+      (function () {
+        try {
+          var t = localStorage.getItem('ai-theme');
+          if (t === 'light' || t === 'dark') {
+            document.documentElement.setAttribute('data-theme', t);
+            document.documentElement.style.colorScheme = t;
+          }
+        } catch (e) {}
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <p style="font-family: system-ui, sans-serif; padding: 2rem">
+        Ampersand-Interactive: complexity, refined. Please enable JavaScript to view this site.
+      </p>
+    </noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

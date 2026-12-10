@@ -1,0 +1,34 @@
+{
+  "experiments": [
+    {
+      "id": "fog-isles",
+      "title": "Vesper and the Fog Isles",
+      "genre": "Adventure",
+      "status": "Prototype",
+      "summary": "Far to the north lie the Fog Isles, seven islands in a cold, grey sea. Fly Major Lark Vesper through the murk to rescue stranded fishermen, wake the sleepwalkers, and track down the relay behind the Signal.",
+      "controls": "Keyboard or touch · Arrows to choose, Enter or Space to start",
+      "url": "/test-games/fog-isles/index.html",
+      "device": "Desktop or mobile"
+    },
+    {
+      "id": "arctic-hunt",
+      "title": "Arctic Bear Hunt",
+      "genre": "Arcade",
+      "status": "Prototype",
+      "summary": "The bear is hungry. Hunt the fish, seals, and penguins before they reach the ice floe.",
+      "controls": "Arrow keys or A / D to move · Space to throw",
+      "url": "/test-games/polar-hunt2/index.html",
+      "device": "Desktop · keyboard"
+    },
+    {
+      "id": "polar-hunt",
+      "title": "Polar Bear Hunt",
+      "genre": "Arcade",
+      "status": "Sketch",
+      "summary": "The first take on the bear: a wave shooter where rows of fish and seals rain ice shards down on a polar bear holding the floe.",
+      "controls": "Arrow keys to move · Space to throw · Enter to restart",
+      "url": "/test-games/polar-hunt/index.html",
+      "device": "Desktop · keyboard"
+    }
+  ]
+}

@@ -1,12 +1,30 @@
 {
   "products": [
     {
-      "id": "Nosey Boopers",
+      "id": "nosey-boopers",
       "name": "Nosey Boopers",
-      "description": "The Cutest Reflex Game on iOS \n Get ready for endless smiles with Nosey Boopers! Test your reflexes and have a blast as you boop the noses of adorable animated animals popping in and out of doors in a variety of whimsical locations. From playful puppies on the farm to sneaky bunnies in the office, each charming character has unique, delightful graphics that will keep you coming back for more.",
+      "platform": "iPhone & iPad",
+      "tagline": "The cutest reflex game on iOS.",
+      "summary": "Boop the noses of adorable animals as they pop in and out of doors. Quick to learn, hard to put down.",
+      "description": "Test your reflexes in a game made of smiles. Playful puppies on the farm, sneaky bunnies in the office — every location is packed with characters who pop out just long enough for a boop.",
+      "features": [
+        {
+          "title": "Built for reflexes",
+          "text": "Noses appear and vanish in a blink. Tap fast, tap true, and chase a better score every round."
+        },
+        {
+          "title": "Whimsical places",
+          "text": "From the farm to the office, each location has its own crowd of characters and doors to watch."
+        },
+        {
+          "title": "Characters with charm",
+          "text": "Hand-crafted animals with delightful animations that keep you coming back for one more boop."
+        }
+      ],
       "image": "/images/NoseyBoopers.png",
+      "imageAlt": "Nosey Boopers artwork: a fox, a bunny, a cat and a bear getting their noses booped",
       "link": "https://apps.apple.com/us/app/nosey-boopers/id6746738706",
-      "linkText": "Play Now"
+      "linkText": "Download on the App Store"
     }
   ]
 }
